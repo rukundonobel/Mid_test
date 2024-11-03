@@ -21,6 +21,8 @@
         <url-pattern>/</url-pattern>
     </servlet-mapping>
 
+
+
     <!--Code anti-altération-->
     <filter>
         <filter-name>encoding</filter-name>
@@ -52,7 +54,6 @@
         <url-pattern>/css/**</url-pattern>
         <url-pattern>/images/**</url-pattern>
     </servlet-mapping>
-
     <!--Configurer le chemin du fichier Spring-->
     <context-param>
         <param-name>contextConfigLocation</param-name>

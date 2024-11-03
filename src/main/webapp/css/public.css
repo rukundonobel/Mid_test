@@ -14,22 +14,22 @@
 
 .required::after {
     content: "*";
-    color: red;
+    color: blue;
     margin-left: 4px;
 }
 
-/* Login Page*/
+
 .form-group-centered {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    align-items: center; /
+    align-items: center;
 }
 
 .binary-switch {
     width: 130px;
     height: 40px;
-    background-color: #838080;
+    background-color: #586b90;
     border-radius: 20px;
     position: relative;
     cursor: pointer;
@@ -84,7 +84,7 @@
     height: auto;
 }
 
-/*Index Page*/
+
 .sidebar-sticky {
     position: fixed;
     top: 56px;bottom: 0;
