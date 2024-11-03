@@ -25,7 +25,7 @@
         <!--Injecter dans le pool de connexions-->
         <property name="dataSource" ref="dataSource"/>
         <!--Activer le nom de classe à utiliser comme alias dans la classe d'entité-->
-        <property name="typeAliasesPackage" value="com.yx.po"></property>
+        <property name="typeAliasesPackage" value="com.library.model"></property>
 
         <!--Pagination-->
         <property name="plugins">
@@ -44,12 +44,12 @@
 
     <!--Dao nécessite la prise en charge de MapperScannerConfigurer-->
     <bean id="mapperScannerConfigurer" class="org.mybatis.spring.mapper.MapperScannerConfigurer">
-        <property name="basePackage" value="com.yx.dao"/>
+        <property name="basePackage" value="com.library.dao"/>
         <property name="sqlSessionFactoryBeanName" value="sqlSessionFactory"/>
     </bean>
     <!--Informez l'emplacement de l'annotation Spring pour garantir la validité de l'annotation. L'analyse d'annotation
      suivante signifie que le contrôleur n'analyse pas, mais analyse le service et le dao-->
-    <context:component-scan base-package="com.yx">
+    <context:component-scan base-package="com.library">
         <context:exclude-filter type="annotation" expression="org.springframework.stereotype.Controller"></context:exclude-filter>
     </context:component-scan>
     <!--Présentation d'un gestionnaire de transactions-->

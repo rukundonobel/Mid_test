@@ -250,7 +250,7 @@
             openEditDialog(adminId);
         });
 
-        //Make sure the click event is only bound once.
+
         $(document).off('click', '.deleteButton').on('click', '.deleteButton', function () {
             var adminId = $(this).closest('tr').find('.item-check').data('id');
             deleteAdmin(adminId);
